@@ -1,0 +1,10 @@
+{
+  "locations": ["Noida", "Lucknow", "Bengaluru", "Chennai", "Hyderabad", "Nagpur", "Pune", "Madurai", "Vijayawada", "Kolkata"],
+  "lobs": ["DFS", "DBS", "DPO", "ERS"],
+  "email_domains": ["hcltech.com"],
+  "deadline": null,
+  "rulebook": null,
+  "disabled_by_location": {},
+  "outdoor_exceptions": [],
+  "fixture_slots": []
+}
